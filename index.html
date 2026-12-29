@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TENSÁR Ingeniería y Estructuras S.A.S. — Empresa líder en ingeniería civil, diseño estructural, construcción de obras civiles, consultoría técnica y supervisión de proyectos en Colombia." />
+  <meta name="keywords" content="ingeniería civil, estructuras, construcción, consultoría técnica, diseño estructural, interventoría, Colombia, TENSÁR" />
+  <meta name="author" content="TENSÁR Ingeniería y Estructuras S.A.S." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="TENSÁR Ingeniería y Estructuras S.A.S." />
+  <meta property="og:description" content="Ingeniería civil de alto nivel. Diseño, construcción y supervisión de proyectos estructurales con precisión y solidez." />
+  <meta property="og:type" content="website" />
+  <title>TENSÁR Ingeniería y Estructuras S.A.S.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header class="header" id="header">
+    <div class="header__container container">
+
+      <a href="#inicio" class="header__logo" aria-label="TENSÁR — Inicio">
+        <img src="assets/images/logo-horizontal.jpg" alt="TENSÁR Ingeniería y Estructuras S.A.S." class="header__logo-img" />
+        <span class="header__logo-fallback">
+          <span class="header__logo-name">TENSÁR</span>
+          <span class="header__logo-sub">INGENIERÍA Y ESTRUCTURAS S.A.S.</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#inicio"    class="nav__link active">Inicio</a></li>
+          <li><a href="#nosotros"  class="nav__link">Nosotros</a></li>
+          <li><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li><a href="#contacto"  class="nav__link nav__link--cta">Contáctenos</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         SECCIÓN 1: HERO / INICIO
+    ============================================================ -->
+    <section class="hero" id="inicio">
+
+      <div class="hero__bg"></div>
+      <div class="hero__overlay"></div>
+
+      <!-- Estructura metálica real de fondo (lado derecho) -->
+      <div class="hero__structure-photo" aria-hidden="true">
+        <img src="assets/images/estructura.jpg" alt="" />
+      </div>
+
+      <!-- Detalles rojos decorativos -->
+      <div class="hero__deco" aria-hidden="true">
+        <div class="hero__deco-tl"></div>
+        <div class="hero__deco-br"></div>
+        <div class="hero__deco-line-tr"></div>
+        <div class="hero__deco-line-bl"></div>
+      </div>
+
+      <!-- Marca de agua -->
+      <div class="hero__watermark" aria-hidden="true">
+        <img src="assets/images/logo-marca-agua.jpg" alt="" class="hero__watermark-img" onerror="this.style.display='none'" />
+        <svg class="hero__watermark-svg" viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <text x="200" y="160" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="120" fill="white" opacity="0.05">T</text>
+        </svg>
+      </div>
+
+      <!-- Contenido -->
+      <div class="hero__content container">
+        <div class="hero__text" data-animate="fade-up">
+          <span class="hero__eyebrow">Ingeniería Civil &amp; Estructuras</span>
+          <h1 class="hero__title">
+            Construimos el futuro<br />
+            con <span class="hero__title--accent">precisión</span> y solidez
+          </h1>
+          <p class="hero__description">
+            TENSÁR Ingeniería y Estructuras S.A.S. es una empresa especializada en el diseño,
+            planificación, construcción y supervisión de proyectos de ingeniería civil y estructural,
+            comprometida con la excelencia técnica y la calidad en cada obra.
+          </p>
+          <div class="hero__actions">
+            <a href="#contacto" class="btn btn--primary">
+              <i class="fa-solid fa-paper-plane"></i> Contáctenos
+            </a>
+            <a href="#servicios" class="btn btn--outline">
+              <i class="fa-solid fa-hard-hat"></i> Nuestros Servicios
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__stats" data-animate="fade-up" data-delay="200">
+          <div class="hero__stat">
+            <span class="hero__stat-number">+10</span>
+            <span class="hero__stat-label">Años de experiencia</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">+50</span>
+            <span class="hero__stat-label">Proyectos ejecutados</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">100%</span>
+            <span class="hero__stat-label">Clientes satisfechos</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#nosotros" class="hero__scroll" aria-label="Ir a Nosotros">
+        <span class="hero__scroll-dot"></span>
+      </a>
+
+    </section>
+
+
+    <!-- ============================================================
+         SECCIÓN 2: NOSOTROS
+    ============================================================ -->
+    <section class="about" id="nosotros">
+      <div class="section__watermark" aria-hidden="true">
+        <img src="assets/images/logo-marca-agua.jpg" alt="" onerror="this.style.display='none'" />
+      </div>
+      <div class="container">
+
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__eyebrow">Quiénes somos</span>
+          <h2 class="section__title">TENSÁR Ingeniería y Estructuras</h2>
+          <div class="section__divider"></div>
+        </div>
+
+        <div class="about__intro" data-animate="fade-up">
+          <div class="about__intro-text">
+            <p class="about__lead">
+              TENSÁR Ingeniería y Estructuras S.A.S. es una empresa colombiana dedicada al desarrollo
+              integral de proyectos de ingeniería civil y estructural, con un enfoque basado en la
+              innovación técnica, la calidad constructiva y el cumplimiento riguroso de los estándares
+              normativos del sector.
+            </p>
+            <p>
+              <!-- PROVISIONAL → reemplazar con descripción corporativa oficial -->
+              [DESCRIPCIÓN CORPORATIVA — Texto pendiente de confirmación por parte de la empresa.
+              Incluir historia, origen, trayectoria y principales áreas de actuación.]
+            </p>
+          </div>
+          <div class="about__intro-visual">
+            <div class="about__accent-block">
+              <div class="about__accent-line"></div>
+              <img src="assets/images/logo-circular.jpg" alt="TENSÁR — Logo circular" class="about__logo-circular" onerror="this.style.display='none'" />
+            </div>
+          </div>
+        </div>
+
+        <div class="about__pillars">
+          <article class="about__pillar" data-animate="fade-up" data-delay="0">
+            <div class="about__pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3 class="about__pillar-title">Misión</h3>
+            <p class="about__pillar-text">
+              <!-- PROVISIONAL -->
+              Proporcionar soluciones de ingeniería civil y estructural de alto nivel técnico,
+              orientadas a satisfacer las necesidades de nuestros clientes con responsabilidad,
+              innovación y compromiso con la calidad en cada proyecto.
+            </p>
+          </article>
+          <article class="about__pillar" data-animate="fade-up" data-delay="150">
+            <div class="about__pillar-icon"><i class="fa-solid fa-eye"></i></div>
+            <h3 class="about__pillar-title">Visión</h3>
+            <p class="about__pillar-text">
+              <!-- PROVISIONAL -->
+              Consolidarnos como empresa de referencia en ingeniería civil y estructural en Colombia,
+              reconocida por la excelencia técnica, la solidez de nuestras obras y la confianza que
+              generamos en cada cliente.
+            </p>
+          </article>
+          <article class="about__pillar" data-animate="fade-up" data-delay="300">
+            <div class="about__pillar-icon"><i class="fa-solid fa-gem"></i></div>
+            <h3 class="about__pillar-title">Valores</h3>
+            <ul class="about__values-list">
+              <!-- PROVISIONAL -->
+              <li><i class="fa-solid fa-check"></i> Integridad profesional</li>
+              <li><i class="fa-solid fa-check"></i> Excelencia técnica</li>
+              <li><i class="fa-solid fa-check"></i> Responsabilidad y cumplimiento</li>
+              <li><i class="fa-solid fa-check"></i> Innovación continua</li>
+              <li><i class="fa-solid fa-check"></i> Compromiso con la seguridad</li>
+              <li><i class="fa-solid fa-check"></i> Trabajo colaborativo</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="about__philosophy" data-animate="fade-up">
+          <div class="about__philosophy-inner">
+            <i class="fa-solid fa-quote-left about__philosophy-quote"></i>
+            <blockquote class="about__philosophy-text">
+              <!-- PROVISIONAL -->
+              "En TENSÁR, cada estructura es el resultado de un proceso riguroso donde la ingeniería
+              y la precisión se convierten en el fundamento de obras que perduran en el tiempo."
+            </blockquote>
+            <cite class="about__philosophy-author">— TENSÁR Ingeniería y Estructuras S.A.S.</cite>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECCIÓN 3: SERVICIOS
+    ============================================================ -->
+    <section class="services" id="servicios">
+      <div class="section__watermark" aria-hidden="true">
+        <img src="assets/images/logo-marca-agua.jpg" alt="" onerror="this.style.display='none'" />
+      </div>
+      <div class="container">
+
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__eyebrow">Lo que hacemos</span>
+          <h2 class="section__title">Nuestros Servicios</h2>
+          <div class="section__divider"></div>
+          <p class="section__subtitle">Soluciones integrales en ingeniería civil y estructural, desde la concepción del proyecto hasta su entrega final.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card" data-animate="fade-up" data-delay="0">
+            <div class="service-card__icon"><i class="fa-solid fa-drafting-compass"></i></div>
+            <h3 class="service-card__title">Ingeniería Civil</h3>
+            <p class="service-card__text">Desarrollo de proyectos de ingeniería civil con altos estándares técnicos, aplicando metodologías modernas y normativas vigentes.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="80">
+            <div class="service-card__icon"><i class="fa-solid fa-ruler-combined"></i></div>
+            <h3 class="service-card__title">Diseño y Planificación</h3>
+            <p class="service-card__text">Planificación integral y diseño técnico de proyectos civiles y estructurales, garantizando viabilidad, eficiencia y cumplimiento.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="160">
+            <div class="service-card__icon"><i class="fa-solid fa-hard-hat"></i></div>
+            <h3 class="service-card__title">Construcción de Obras Civiles</h3>
+            <p class="service-card__text">Ejecución directa de obras civiles con equipos especializados, materiales de primera calidad y control riguroso de procesos.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="240">
+            <div class="service-card__icon"><i class="fa-solid fa-building-columns"></i></div>
+            <h3 class="service-card__title">Diseño y Ejecución de Estructuras</h3>
+            <p class="service-card__text">Diseño estructural detallado y ejecución en concreto, acero y materiales mixtos, con análisis sísmico conforme a la NSR.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="320">
+            <div class="service-card__icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3 class="service-card__title">Consultoría Técnica</h3>
+            <p class="service-card__text">Asesoría especializada para la toma de decisiones técnicas, optimización de proyectos y resolución de problemas complejos.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="400">
+            <div class="service-card__icon"><i class="fa-solid fa-clipboard-check"></i></div>
+            <h3 class="service-card__title">Supervisión e Interventoría</h3>
+            <p class="service-card__text">Control técnico, administrativo y financiero de obras civiles, asegurando cumplimiento de especificaciones, plazos y presupuestos.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="480">
+            <div class="service-card__icon"><i class="fa-solid fa-chart-bar"></i></div>
+            <h3 class="service-card__title">Estudios y Análisis Estructurales</h3>
+            <p class="service-card__text">Análisis de vulnerabilidad sísmica, diagnósticos de patología estructural y evaluación de capacidad portante de estructuras existentes.</p>
+            <div class="service-card__accent"></div>
+          </article>
+          <article class="service-card" data-animate="fade-up" data-delay="560">
+            <div class="service-card__icon"><i class="fa-solid fa-wrench"></i></div>
+            <h3 class="service-card__title">Mantenimiento y Adecuación</h3>
+            <p class="service-card__text">Programas de mantenimiento preventivo y correctivo, reforzamiento estructural y adecuación de infraestructuras existentes.</p>
+            <div class="service-card__accent"></div>
+          </article>
+        </div>
+
+        <div class="services__cta" data-animate="fade-up">
+          <p>¿Tiene un proyecto en mente? Hablemos de cómo podemos ayudarle.</p>
+          <a href="#contacto" class="btn btn--primary">Solicitar consultoría</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECCIÓN 4: CONTACTO
+    ============================================================ -->
+    <section class="contact" id="contacto">
+      <div class="section__watermark" aria-hidden="true">
+        <img src="assets/images/logo-marca-agua.jpg" alt="" onerror="this.style.display='none'" />
+      </div>
+      <div class="container">
+
+        <div class="section__header" data-animate="fade-up">
+          <span class="section__eyebrow">Hablemos</span>
+          <h2 class="section__title">Contáctenos</h2>
+          <div class="section__divider"></div>
+          <p class="section__subtitle">Estamos disponibles para atender su consulta y hacer realidad su proyecto.</p>
+        </div>
+
+        <div class="contact__layout">
+
+          <div class="contact__info" data-animate="fade-up">
+            <div class="contact__info-block">
+              <div class="contact__info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <h3 class="contact__info-label">WhatsApp</h3>
+                <a href="https://wa.me/57XXXXXXXXXX" class="contact__info-value" target="_blank" rel="noopener noreferrer">
+                  +57 [Número] <!-- PROVISIONAL -->
+                </a>
+              </div>
+            </div>
+            <div class="contact__info-block">
+              <div class="contact__info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h3 class="contact__info-label">Correo electrónico</h3>
+                <a href="mailto:correo@tensar.com.co" class="contact__info-value">
+                  [correo@tensar.com.co] <!-- PROVISIONAL -->
+                </a>
+              </div>
+            </div>
+            <div class="contact__info-block">
+              <div class="contact__info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h3 class="contact__info-label">Dirección</h3>
+                <p class="contact__info-value">[Dirección, Ciudad, Colombia] <!-- PROVISIONAL --></p>
+              </div>
+            </div>
+            <div class="contact__info-block">
+              <div class="contact__info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <h3 class="contact__info-label">Horario de atención</h3>
+                <p class="contact__info-value">Lunes a Viernes: 8:00 a.m. – 6:00 p.m. <!-- PROVISIONAL --></p>
+              </div>
+            </div>
+            <div class="contact__social">
+              <h3 class="contact__social-title">Síguenos en</h3>
+              <div class="contact__social-links">
+                <a href="#" class="contact__social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="contact__social-link" aria-label="Facebook"  target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="contact__social-link" aria-label="LinkedIn"  target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="contact__social-link" aria-label="YouTube"   target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__form-wrapper" data-animate="fade-up" data-delay="150">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="contact-form__row">
+                <div class="contact-form__group">
+                  <label for="contactName" class="contact-form__label">Nombre completo <span class="required">*</span></label>
+                  <input type="text" id="contactName" name="name" class="contact-form__input" placeholder="Su nombre completo" autocomplete="name" required />
+                  <span class="contact-form__error" id="nameError"></span>
+                </div>
+                <div class="contact-form__group">
+                  <label for="contactEmail" class="contact-form__label">Correo electrónico <span class="required">*</span></label>
+                  <input type="email" id="contactEmail" name="email" class="contact-form__input" placeholder="su@correo.com" autocomplete="email" required />
+                  <span class="contact-form__error" id="emailError"></span>
+                </div>
+              </div>
+              <div class="contact-form__row">
+                <div class="contact-form__group">
+                  <label for="contactPhone" class="contact-form__label">Teléfono</label>
+                  <input type="tel" id="contactPhone" name="phone" class="contact-form__input" placeholder="+57 300 000 0000" autocomplete="tel" />
+                </div>
+                <div class="contact-form__group">
+                  <label for="contactSubject" class="contact-form__label">Asunto <span class="required">*</span></label>
+                  <select id="contactSubject" name="subject" class="contact-form__input contact-form__select" required>
+                    <option value="" disabled selected>Seleccione un asunto</option>
+                    <option value="ingenieria-civil">Ingeniería Civil</option>
+                    <option value="diseno-estructural">Diseño Estructural</option>
+                    <option value="consultoria">Consultoría Técnica</option>
+                    <option value="supervision">Supervisión e Interventoría</option>
+                    <option value="presupuesto">Solicitar Presupuesto</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <span class="contact-form__error" id="subjectError"></span>
+                </div>
+              </div>
+              <div class="contact-form__group">
+                <label for="contactMessage" class="contact-form__label">Mensaje <span class="required">*</span></label>
+                <textarea id="contactMessage" name="message" class="contact-form__input contact-form__textarea" placeholder="Cuéntenos sobre su proyecto o consulta..." rows="6" required></textarea>
+                <span class="contact-form__error" id="messageError"></span>
+              </div>
+              <div class="contact-form__footer">
+                <p class="contact-form__privacy"><i class="fa-solid fa-lock"></i> Sus datos son tratados con confidencialidad.</p>
+                <button type="submit" class="btn btn--primary" id="submitBtn">
+                  <i class="fa-solid fa-paper-plane"></i> Enviar solicitud
+                </button>
+              </div>
+              <div class="contact-form__success" id="formSuccess" hidden>
+                <i class="fa-solid fa-circle-check"></i>
+                <strong>¡Mensaje enviado!</strong>
+                <p>Gracias por contactarnos. Le responderemos a la brevedad.</p>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-grid">
+
+        <div class="footer__col footer__col--brand">
+          <a href="#inicio" class="footer__logo">
+            <img src="assets/images/logo-horizontal.jpg" alt="TENSÁR" class="footer__logo-img" onerror="this.style.display='none'" />
+            <span class="footer__logo-text">TENSÁR</span>
+          </a>
+          <p class="footer__brand-desc">Empresa especializada en ingeniería civil y estructural, comprometida con la excelencia técnica y la calidad en cada proyecto.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Facebook"  target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn"  target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="footer__social-link" aria-label="YouTube"   target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Navegación</h3>
+          <ul class="footer__nav-list">
+            <li><a href="#inicio"    class="footer__nav-link">Inicio</a></li>
+            <li><a href="#nosotros"  class="footer__nav-link">Nosotros</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Servicios</a></li>
+            <li><a href="#contacto"  class="footer__nav-link">Contáctenos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Servicios</h3>
+          <ul class="footer__nav-list">
+            <li><a href="#servicios" class="footer__nav-link">Ingeniería Civil</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Diseño Estructural</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Construcción de Obras</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Consultoría Técnica</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Supervisión e Interventoría</a></li>
+            <li><a href="#servicios" class="footer__nav-link">Análisis Estructurales</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__col-title">Contacto</h3>
+          <ul class="footer__contact-list">
+            <li><i class="fa-brands fa-whatsapp"></i><span>+57 [Número] <!-- PROVISIONAL --></span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>[correo@tensar.com.co] <!-- PROVISIONAL --></span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>[Dirección, Ciudad] <!-- PROVISIONAL --></span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copyright">&copy; <span id="footerYear"></span> TENSÁR Ingeniería y Estructuras S.A.S. Todos los derechos reservados.</p>
+        <p class="footer__legal">Diseño y desarrollo web profesional.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/57XXXXXXXXXX" class="whatsapp-float" id="whatsappFloat" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float__tooltip">¡Escríbenos!</span>
+  </a>
+
+  <!-- Volver al inicio -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver al inicio" hidden>
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
