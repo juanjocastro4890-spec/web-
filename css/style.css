@@ -16,6 +16,7 @@
   --red:        #F10808;
   --red-dk:     #C80606;
   --font:       'Montserrat', sans-serif;
+  --font-title: 'Barlow Condensed', sans-serif;
   --header-h:   80px;
   --radius-sm:  4px;
   --radius-md:  8px;
@@ -109,11 +110,14 @@ input, textarea, select { font-family: var(--font); }
   margin-bottom: .5rem;
 }
 .section__title {
-  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-family: var(--font-title);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
   font-weight: 800;
   color: var(--black);
-  line-height: 1.2;
+  line-height: 1.0;
   margin-bottom: .9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 .section__divider {
   width: 56px; height: 4px;
@@ -428,12 +432,14 @@ input, textarea, select { font-family: var(--font); }
   margin-bottom: 1rem;
 }
 .hero__title {
-  font-size: clamp(2.2rem, 5.5vw, 4rem);
-  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 700;
   color: var(--white);
-  line-height: 1.1;
+  line-height: 1.2;
   margin-bottom: 1.4rem;
-  letter-spacing: -.01em;
+  letter-spacing: 1px;
+  text-transform: none;
 }
 .hero__title--accent { color: var(--red); }
 
@@ -931,7 +937,13 @@ a.contact__info-value:hover { color: var(--red); }
   gap: 3rem;
 }
 .footer__logo { display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 1rem; }
-.footer__logo-img { height: 44px; width: auto; object-fit: contain; filter: brightness(0) invert(1); }
+.footer__logo-img { 
+  height: auto; 
+  width: 220px; 
+  object-fit: contain;
+  border-radius: 8px;
+}
+.footer__logo-text { display: none; }
 .footer__logo-text { font-size: 1.5rem; font-weight: 800; letter-spacing: .06em; color: var(--white); }
 .footer__brand-desc { font-size: .88rem; color: rgba(255,255,255,.5); line-height: 1.7; margin-bottom: 1.4rem; max-width: 300px; }
 .footer__social { display: flex; gap: .6rem; }
@@ -1076,11 +1088,119 @@ a.contact__info-value:hover { color: var(--red); }
    15. RESPONSIVE — MÓVIL PEQUEÑO (≤ 480px)
 ---------------------------------------------------------------- */
 @media (max-width: 480px) {
-  .hero__title { font-size: 2rem; }
+  .hero__title { font-size: 2.6rem; }
   .team__grid  { grid-template-columns: 1fr; }
   .hero__deco-tl { width: 180px; height: 180px; }
   .hero__deco-br { width: 160px; height: 160px; }
   .about__philosophy { padding: 2rem; }
+}
+
+/* Imagen banner Nosotros */
+.about__photo-banner {
+  position: relative;
+  z-index: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 3.5rem;
+  height: 300px;
+}
+.about__photo-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.about__photo-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8,8,8,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about__photo-banner-overlay span {
+  font-family: var(--font-title);
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Imagen en tarjetas de servicios */
+.service-card__img-wrapper {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+  margin: -24px -24px 16px -24px;
+  width: calc(100% + 48px);
+}
+.service-card__img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.service-card:hover .service-card__img-wrapper img {
+  transform: scale(1.06);
+}
+.about__pillar-title {
+  font-family: var(--font-title) !important;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.service-card__title {
+  font-family: var(--font-title) !important;
+  font-size: 1.1rem !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.about__philosophy-text {
+  font-family: var(--font-title) !important;
+  font-size: clamp(1.2rem, 2vw, 1.5rem) !important;
+  letter-spacing: 1px;
+}
+
+.about__philosophy-author {
+  font-family: var(--font-title) !important;
+  font-size: 1rem !important;
+  letter-spacing: 3px;
+}
+
+.footer__col-title {
+  font-family: var(--font-title) !important;
+  font-size: 0.9rem !important;
+  letter-spacing: 3px;
+}
+
+.hero__eyebrow,
+.section__eyebrow {
+  font-family: var(--font-title) !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 4px;
+}
+
+.btn {
+  font-family: var(--font-title) !important;
+  font-size: 1rem !important;
+  letter-spacing: 2px;
+}
+
+.nav__link {
+  font-family: var(--font-title) !important;
+  font-size: 0.9rem !important;
+  letter-spacing: 2px;
+}
+
+.contact__info-label,
+.contact__social-title {
+  font-family: var(--font-title) !important;
+  letter-spacing: 2px;
 }
 
 /* ----------------------------------------------------------------
