@@ -13,7 +13,7 @@
   <title>TENSÁR Ingeniería y Estructuras S.A.S.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -25,13 +25,13 @@
   <header class="header" id="header">
     <div class="header__container container">
 
-      <a href="#inicio" class="header__logo" aria-label="TENSÁR — Inicio">
+      <div class="header__logo" id="logoBtn" aria-label="Ver logo TENSÁR" title="Clic para ver el logo">
         <img src="assets/images/logo-horizontal.jpg" alt="TENSÁR Ingeniería y Estructuras S.A.S." class="header__logo-img" />
         <span class="header__logo-fallback">
           <span class="header__logo-name">TENSÁR</span>
           <span class="header__logo-sub">INGENIERÍA Y ESTRUCTURAS S.A.S.</span>
         </span>
-      </a>
+      </div>
 
       <nav class="nav" id="nav" aria-label="Navegación principal">
         <ul class="nav__list">
@@ -486,6 +486,18 @@
   <button class="back-to-top" id="backToTop" aria-label="Volver al inicio" hidden>
     <i class="fa-solid fa-chevron-up"></i>
   </button>
+
+  <!-- Modal Logo -->
+  <div class="logo-modal" id="logoModal" hidden>
+    <div class="logo-modal__backdrop" id="logoModalBackdrop"></div>
+    <div class="logo-modal__content">
+      <button class="logo-modal__close" id="logoModalClose" aria-label="Cerrar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img src="assets/images/logo-horizontal.jpg" alt="TENSÁR Ingeniería y Estructuras S.A.S." class="logo-modal__img" />
+      <p class="logo-modal__name">TENSÁR Ingeniería y Estructuras S.A.S.</p>
+    </div>
+  </div>
 
   <script src="js/main.js"></script>
 </body>
